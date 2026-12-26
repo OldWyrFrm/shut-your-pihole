@@ -16,6 +16,7 @@ connectivitycheck.gstatic.com
 # Tonies
 prod.de.tbs.toys
 rtnl.bxcl.de
+tonie.cloud
 
 # Vizio
 control2.tvinteractive.tv
